@@ -1,5 +1,5 @@
-World Prismic Capture
-Copyright (c) 2026 World Prismic. All rights reserved.
+Parallum World Companion
+Copyright (c) 2026 Parallum. All rights reserved.
 
 You may download and use this software free of charge for your own personal, non-commercial use.
 
@@ -12,10 +12,10 @@ You may share the official, unmodified download link.
 
 The software is provided "as is", without warranty of any kind, express or implied, including
 merchantability, fitness for a particular purpose and non-infringement. To the extent the law
-allows, World Prismic is not liable for any claim, damages or other liability arising from the
+allows, Parallum is not liable for any claim, damages or other liability arising from the
 software or its use, including loss of data. Keep your own backups of your photos.
 
-"VRChat" is a trademark of VRChat Inc. World Prismic is not affiliated with or endorsed by
+"VRChat" is a trademark of VRChat Inc. Parallum is not affiliated with or endorsed by
 VRChat Inc. World names and content belong to their creators.
 
 Open-source components are included under their own licences; see THIRD_PARTY_NOTICES.txt.
