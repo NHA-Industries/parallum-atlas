@@ -1,0 +1,22 @@
+World Prismic Capture
+Copyright (c) 2026 World Prismic. All rights reserved.
+
+You may download and use this software free of charge for your own personal, non-commercial use.
+
+You may not, except as far as the law expressly allows despite this limitation:
+  * sell, rent, sublicense or otherwise charge for the software;
+  * distribute modified versions, or present the software or parts of it as your own;
+  * reverse engineer, decompile, disassemble, unpack or repackage the software;
+  * remove or change copyright notices, this licence or the update signature checks.
+You may share the official, unmodified download link.
+
+The software is provided "as is", without warranty of any kind, express or implied, including
+merchantability, fitness for a particular purpose and non-infringement. To the extent the law
+allows, World Prismic is not liable for any claim, damages or other liability arising from the
+software or its use, including loss of data. Keep your own backups of your photos.
+
+"VRChat" is a trademark of VRChat Inc. World Prismic is not affiliated with or endorsed by
+VRChat Inc. World names and content belong to their creators.
+
+Open-source components are included under their own licences; see THIRD_PARTY_NOTICES.txt.
+These terms don't limit your rights under those licences.
