@@ -1,5 +1,3 @@
-<img src="parallum-logo.png" width="96" alt="Parallum logo">
-
 # Parallum World Companion
 
 A free companion app for VRChat photographers. It keeps track of **which world every screenshot was taken in**, so you can find your photos by world, see where you've been, and get back to worlds you liked.
@@ -11,6 +9,16 @@ Get **`ParallumWorldCompanion-<version>.exe`** from the [latest release](../../r
 Windows may show a SmartScreen warning ("unknown publisher") the first time, because the app isn't code-signed yet. Only download it from this page.
 
 Once it's running, it can update itself: **Settings › Updates › Check for updates**. Every update is signed by Parallum, and the app refuses anything that isn't.
+
+### Check your download
+
+Each release lists the file's **SHA-256** fingerprint. To check that your copy is the real file, open PowerShell in the folder you saved it to and run:
+
+```powershell
+Get-FileHash .\ParallumWorldCompanion-<version>.exe
+```
+
+The Hash it shows should match the one on the release page exactly. If it doesn't, delete the file and download it again from this page.
 
 ## What it does
 
