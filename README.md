@@ -37,6 +37,7 @@ The **Guide** tab in the app explains every tool in more detail.
 - It reads only the world-join lines from VRChat's log, and the world saved in your screenshots. It never stores anything about other players.
 - It never asks for your VRChat login, and it doesn't change VRChat.
 - It only goes online when you check for updates (automatic checks are off unless you turn them on), or open a world page in your browser.
+- You can check this yourself: **Settings › Privacy › Network activity** lists every time the app has gone online.
 
 ## Requirements
 
