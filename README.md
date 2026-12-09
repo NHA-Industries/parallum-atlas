@@ -1,10 +1,14 @@
-# Parallum World Companion
+# Parallum Atlas
+
+*Discover beyond the familiar.*
+
+Parallum Atlas was called Parallum World Companion until version 1.3.5. Copies you already have update to Atlas by themselves and keep all your data.
 
 A free companion app for VRChat photographers. It keeps track of **which world every screenshot was taken in**, so you can find your photos by world, see where you've been, and get back to worlds you liked.
 
 ## Download
 
-Get **`ParallumWorldCompanion-<version>.exe`** from the [latest release](../../releases/latest). It's a single file, so there's nothing to install: put it in a folder of your own (for example Documents) and double-click it.
+Get **`ParallumAtlas-<version>.exe`** from the [latest release](../../releases/latest). It's a single file, so there's nothing to install: put it in a folder of your own (for example Documents) and double-click it.
 
 Windows may show a SmartScreen warning ("unknown publisher") the first time, because the app isn't code-signed yet. Only download it from this page.
 
@@ -15,7 +19,7 @@ Once it's running, it can update itself: **Settings › Updates › Check for up
 Each release lists the file's **SHA-256** fingerprint. To check that your copy is the real file, open PowerShell in the folder you saved it to and run:
 
 ```powershell
-Get-FileHash .\ParallumWorldCompanion-<version>.exe
+Get-FileHash .\ParallumAtlas-<version>.exe
 ```
 
 The Hash it shows should match the one on the release page exactly. If it doesn't, delete the file and download it again from this page.
