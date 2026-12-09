@@ -1,4 +1,4 @@
-Parallum World Companion
+Parallum Atlas
 Copyright (c) 2026 Parallum. All rights reserved.
 
 You may download and use this software free of charge for your own personal, non-commercial use.
